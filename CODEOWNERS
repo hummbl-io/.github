@@ -1,0 +1,4 @@
+# Default CODEOWNERS for repositories that do not define their own.
+# Repositories with stricter ownership should add a repo-local CODEOWNERS file.
+
+* @hummbl-dev
