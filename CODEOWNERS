@@ -1,4 +1,8 @@
-# Default CODEOWNERS for repositories that do not define their own.
-# Repositories with stricter ownership should add a repo-local CODEOWNERS file.
-
-* @hummbl-dev
+# CODEOWNERS — hummbl-dev/.github
+CONSTITUTION.md          @reubenbowlby
+KRINEIA.md               @reubenbowlby
+hummbl.repo.yaml         @reubenbowlby
+CODEOWNERS               @reubenbowlby
+_receipts/               @reubenbowlby
+docs/adr/                @reubenbowlby
+*                        @reubenbowlby
