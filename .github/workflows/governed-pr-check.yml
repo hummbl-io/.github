@@ -1,0 +1,55 @@
+name: Governed PR Check
+
+on:
+  workflow_call:
+    inputs:
+      fail-on-findings:
+        description: "Fail the workflow when report-only findings are present."
+        required: false
+        default: false
+        type: boolean
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: governed-pr-check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  governed-pr-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+
+      - name: Write PR body
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s' "$PR_BODY" > pr-body.md
+
+      - name: Fetch changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          gh api "repos/${REPOSITORY}/pulls/${PR_NUMBER}/files?per_page=100" > pr-files.json
+
+      - name: Run governed PR check
+        run: |
+          python3 .github/scripts/governed_pr_check.py \
+            --body-file pr-body.md \
+            --files-json pr-files.json \
+            --markdown-output governed-pr-check.md \
+            ${{ inputs.fail-on-findings && '--fail-on-findings' || '' }}
+
+      - name: Add summary
+        run: |
+          cat governed-pr-check.md >> "$GITHUB_STEP_SUMMARY"
