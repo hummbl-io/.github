@@ -23,9 +23,11 @@ jobs:
   governed-pr-check:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout governed check tools
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
         with:
+          repository: hummbl-dev/.github
+          path: governed-pr-check-tools
           persist-credentials: false
 
       - name: Write PR body
@@ -44,7 +46,7 @@ jobs:
 
       - name: Run governed PR check
         run: |
-          python3 .github/scripts/governed_pr_check.py \
+          python3 governed-pr-check-tools/.github/scripts/governed_pr_check.py \
             --body-file pr-body.md \
             --files-json pr-files.json \
             --markdown-output governed-pr-check.md \
