@@ -5,8 +5,9 @@ Organization-wide defaults and profile for [HUMMBL](https://github.com/hummbl-de
 - `profile/README.md` — Org profile displayed on github.com/hummbl-dev
 - `CONTRIBUTING.md` — Default contributing guide for all repos
 - `SECURITY.md` — Default security reporting policy
-- `.github/ISSUE_TEMPLATE/` — Default issue templates for bugs, CI failures, docs, governance gaps, repo hygiene, and security follow-up
-- `pull_request_template.md` — Default PR summary, validation, risk, and governance checklist
+- `.github/ISSUE_TEMPLATE/` — Default issue templates for agent handoffs, source candidates, governance gates, repo hardening, public collaboration, bugs, CI failures, docs, repo hygiene, and security follow-up
+- `pull_request_template.md` / `PULL_REQUEST_TEMPLATE.md` — Default governed PR interface for linked issue, boundary, source status, change class, and evidence
+- `docs/GOVERNED_THROUGHPUT_DEFAULTS.md` — Inheritance, override, label, and report-only check specification
 - `docs/FLEET_LABELS.md` — Shared label meanings for agent and maintainer triage
 
 These files apply to all repos in the org that don't have their own versions.

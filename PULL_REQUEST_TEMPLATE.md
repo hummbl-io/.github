@@ -1,31 +1,37 @@
-## Summary
+## Linked Issue
 
-Brief description of what this PR changes and why.
+Closes #
 
-## Type of change
+## Boundary
 
-- [ ] Bug fix (non-breaking)
-- [ ] New feature (non-breaking)
-- [ ] Breaking change
-- [ ] Documentation
-- [ ] Refactor / cleanup
-- [ ] CI / tooling
+- [ ] Public
+- [ ] Private
+- [ ] Internal-only
+- [ ] Sensitive / requires review
 
-## Testing
+## Source Status
 
-- [ ] Tests pass locally
-- [ ] New tests added for new functionality
-- [ ] Linting passes
-- [ ] No new warnings or errors in CI
+- [ ] No source/canon impact
+- [ ] Source candidate only
+- [ ] Prior art
+- [ ] Canon-bearing change
+- [ ] Deprecated/removal
 
-## Checklist
+## Change Class
 
-- [ ] Commit messages follow Conventional Commits
-- [ ] Self-review completed
-- [ ] No secrets or credentials committed
-- [ ] Documentation updated if needed
-- [ ] Related issue linked (e.g., Fixes #NNN)
+- [ ] Docs-only
+- [ ] CI/CD
+- [ ] Source packet
+- [ ] Code/runtime
+- [ ] Governance
+- [ ] Public surface
+
+## Evidence
+
+Tests/checks run:
+
+Receipt:
 
 ## Notes
 
-Any additional context, screenshots, or evidence.
+Add only context that changes review, routing, risk, or audit handling.

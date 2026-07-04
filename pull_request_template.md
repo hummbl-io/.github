@@ -1,30 +1,37 @@
-## Summary
+## Linked Issue
 
-Describe the change in 1-3 sentences.
+Closes #
 
-## Why
+## Boundary
 
-Explain the user, product, governance, or operational reason for this change.
+- [ ] Public
+- [ ] Private
+- [ ] Internal-only
+- [ ] Sensitive / requires review
 
-## Validation
+## Source Status
 
-- [ ] Tests added or updated where appropriate
-- [ ] Local verification completed
-- [ ] CI is expected to pass
+- [ ] No source/canon impact
+- [ ] Source candidate only
+- [ ] Prior art
+- [ ] Canon-bearing change
+- [ ] Deprecated/removal
 
-## Risk
+## Change Class
 
-- [ ] Low-risk change
-- [ ] Medium/high-risk change and rollback or containment plan is documented
+- [ ] Docs-only
+- [ ] CI/CD
+- [ ] Source packet
+- [ ] Code/runtime
+- [ ] Governance
+- [ ] Public surface
 
-## Governance
+## Evidence
 
-- [ ] No contract or schema impact
-- [ ] Contract or schema impact is documented and reviewed
-- [ ] Security-sensitive change reviewed with extra care
+Tests/checks run:
 
-## Checklist
+Receipt:
 
-- [ ] Branch targets `main`
-- [ ] Commit messages follow Conventional Commits
-- [ ] Documentation updated if behavior or operations changed
+## Notes
+
+Add only context that changes review, routing, risk, or audit handling.

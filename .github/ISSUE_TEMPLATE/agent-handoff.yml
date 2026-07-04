@@ -1,0 +1,51 @@
+name: Agent handoff
+description: Hand off bounded work to an agent or maintainer.
+title: "Agent handoff: "
+labels:
+  - agent:handoff
+body:
+  - type: dropdown
+    id: boundary
+    attributes:
+      label: Boundary
+      options:
+        - Public
+        - Private
+        - Internal-only
+        - Sensitive / requires review
+    validations:
+      required: true
+  - type: dropdown
+    id: work_class
+    attributes:
+      label: Work class
+      options:
+        - Docs-only
+        - CI/CD
+        - Source packet
+        - Code/runtime
+        - Governance
+        - Public surface
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+      description: State the concrete output expected from the agent.
+    validations:
+      required: true
+  - type: textarea
+    id: authority
+    attributes:
+      label: Authority and limits
+      description: Name what the agent may change and what requires human approval.
+    validations:
+      required: true
+  - type: textarea
+    id: receipt
+    attributes:
+      label: Receipt expectation
+      description: List required checks, PR links, issue updates, or audit notes.
+    validations:
+      required: true

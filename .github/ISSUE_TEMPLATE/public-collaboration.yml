@@ -1,0 +1,50 @@
+name: Public collaboration
+description: Propose public collaboration, contribution, or coordination work.
+title: "Public collaboration: "
+labels:
+  - boundary:public
+body:
+  - type: dropdown
+    id: collaboration_type
+    attributes:
+      label: Collaboration type
+      options:
+        - External contribution
+        - Public documentation
+        - Public issue coordination
+        - Public roadmap or proposal
+        - Partner-facing handoff
+    validations:
+      required: true
+  - type: dropdown
+    id: source_status
+    attributes:
+      label: Source status
+      options:
+        - No source/canon impact
+        - Source candidate only
+        - Prior art
+        - Canon-bearing change
+    validations:
+      required: true
+  - type: textarea
+    id: public_scope
+    attributes:
+      label: Public scope
+      description: State what may be discussed publicly and what is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: routing
+    attributes:
+      label: Routing and reviewer
+      description: Name the owning repo, issue, reviewer role, or blocked decision.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or receipt
+      description: Link public artifacts, checks, or prior decisions.
+    validations:
+      required: true
