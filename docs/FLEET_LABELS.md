@@ -30,6 +30,27 @@ These labels are organization-level conventions for HUMMBL repositories. Individ
 | `receipt:missing` | Work cannot close or merge until an expected receipt is added. |
 | `receipt:complete` | Required audit receipt is present. |
 | `risk:high` | Extra reviewer caution or owner involvement is required. |
+| `v0.1-packet` | Repo has v0.1 boundary, prior art, schema, fixtures, and receipt. |
+| `canonical-candidate` | Proposed for HUMMBL canon, under audit. |
+| `operator-authority` | Issue requires operator decision, agents must not auto-complete. |
+| `agent-safe` | Issue is safe for autonomous agent execution. |
+| `agent-hold` | Issue is blocked for agent execution. |
+| `decision-required` | Issue requires human decision before proceeding. |
+| `evidence-needed` | Issue needs evidence/receipts before closure. |
+| `implementation-bearing` | Repo ships runnable code. |
+| `pattern-reference` | Repo is docs/schema/fixture only, no runtime code. |
+| `external-collab-ready` | Repo is ready for outside contributor participation. |
+
+## Maturity labels
+
+These labels track where a repo sits in the HUMMBL maturity pipeline:
+
+- **`v0.1-packet`** — Repo has a v0.1 boundary, prior art, schema, fixtures, and a receipt. Open for docs/schema/fixture contributions and agent-safe work. Not yet canonical.
+- **`canonical-candidate`** — Repo has been proposed for HUMMBL canon and is under audit. Promotion requires an operator-authority decision and a receipt.
+- **`agent-safe`** — Issue is safe for autonomous agent execution. Agents may pick it up, complete it, and open PRs without human pre-approval.
+- **`agent-hold`** — Issue is blocked for agent execution. Agents must not start work until the hold is cleared.
+- **`operator-authority`** — Issue requires an operator decision. Agents must not auto-complete, close, or merge these issues.
+- **`decision-required`** — Issue requires a human decision before any further work proceeds. Distinct from `operator-authority` in that it may not carry governance authority, but still needs a human call.
 
 ## Usage policy
 
