@@ -21,12 +21,12 @@ permissions:
 
 jobs:
   governed-pr-check:
-    runs-on: [self-hosted, Linux, X64, wsl]
+    runs-on: [self-hosted, Linux, X64, hummbl-ci]
     steps:
       - name: Checkout governed check tools
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          repository: hummbl-dev/.github
+          repository: hummbl-dev-org/.github
           path: governed-pr-check-tools
           persist-credentials: false
 
