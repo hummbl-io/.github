@@ -29,6 +29,10 @@ Thank you for your interest in contributing to HUMMBL projects. This is the org-
 
 New to the org? Start at [hummbl-dev/hummbl-dev START_HERE.md](https://github.com/hummbl-dev/hummbl-dev/blob/main/START_HERE.md).
 
+## Repository naming
+
+New repositories must follow the [HUMMBL Repository Naming Convention](docs/REPO_NAMING_CONVENTION.md). In short: lowercase kebab-case, `hummbl-*` prefix for platform infrastructure, `*-as-code` / `*-ops` / `*-private` suffix families for specific repo types.
+
 ## Repo maturity
 
 HUMMBL repos move through four maturity levels:
