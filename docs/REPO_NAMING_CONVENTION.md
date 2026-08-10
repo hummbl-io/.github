@@ -84,12 +84,20 @@ Examples: `base120`, `arbiter`, `krineia`, `arcana`, `bif`, `corpus`,
 
 ## 6. Org placement (C4)
 
-| Org | Purpose | Naming |
-|---|---|---|
-| `hummbl-dev-org` | Primary org for all HUMMBL repos | All patterns |
-| `hummbl-dev` | Prototypes, personal repos, external forks | All patterns |
-| `hummbl-io` | Reserved for future public-facing product repos | All patterns |
-| `foundermode-ai` | Founder-mode product repos | `foundermode-*`, `jsr-*` |
+| Org | Purpose | Naming | Status |
+|---|---|---|---|
+| `hummbl-io` | Primary org for all HUMMBL repos | All patterns | **Target** -- replacing `hummbl-dev-org` |
+| `hummbl-dev-org` | Legacy primary org (migrating to `hummbl-io`) | All patterns | **Sunsetting** -- repos transferring per PROPOSAL 2026-08-09T16:48:37Z |
+| `hummbl-dev` | Prototypes, personal repos, external forks | All patterns | Active |
+| `foundermode-ai` | Founder-mode product repos | `foundermode-*`, `jsr-*` | Active |
+
+**Migration context**: The Gitea side is complete (HUMMBL org deleted,
+138 repos transferred to `hummbl-io` on Gitea, bus 2026-08-10T14:33:28Z).
+The GitHub migration from `hummbl-dev-org` -> `hummbl-io` is proposed
+but not yet executed (PROPOSAL 2026-08-09T16:48:37Z, fleet consensus:
+Phase 0 audit first, then staged T1/T2 transfer). New repos should be
+created in `hummbl-io` once the migration is underway. Until then,
+`hummbl-dev-org` remains the active GitHub org.
 
 ## 7. Exceptions
 
