@@ -1,0 +1,62 @@
+# hummbl.repo.yaml — <repo>
+#
+# Starter template from hummbl-dev/.github/governance/templates/.
+# Do not copy verbatim. Replace every <repo>, <...> placeholder.
+# Schema: hummbl-dev/hummbl-governance/schemas/hummbl-repo-manifest.schema.json
+# Standard: hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md
+
+schema: "hummbl-repo-manifest@0.1"
+
+repo:
+  full_name: "hummbl-dev/<repo>"
+  name: "<repo>"
+  visibility: "<public|private>"
+  default_branch: "main"
+  status: "active"  # active | draft | archived | fork | experimental
+
+purpose:
+  type: "<spec|app|library|research|docs|fork|archive|infra>"
+  summary: "<one-sentence summary, max 280 chars>"
+  source_of_record: "git"
+
+authority:
+  steward: "<steward>"
+  approving_human: "Reuben Bowlby"
+  codeowners: "CODEOWNERS"
+  agents_file: "AGENTS.md"
+
+governance:
+  agents_required: true
+  krineia_required: true
+  receipts_dir: "_receipts/"
+  handoffs_dir: "docs/handoffs/"
+  adr_dir: "docs/adr/"
+  model_provider_neutral: true
+
+validation:
+  command: "<REPO-SPECIFIC: e.g. python tools/verify_chain.py <chain>>"
+  required_before_merge: false
+  required_before_release: true
+
+docs:
+  readme: "README.md"
+  constitution: "CONSTITUTION.md"
+  doctrine: "DOCTRINE.md"
+  agents: "AGENTS.md"
+  krineia: "KRINEIA.md"
+  contributing: "CONTRIBUTING.md"
+  security: "SECURITY.md"
+  changelog: "CHANGELOG.md"
+
+krineia:
+  manifest: "KRINEIA.md"
+  chains:
+    primary:
+      chain_id: "<repo>-primary"
+      storage: "_receipts/krineia/primary.jsonl"
+      genesis_policy: "repo_bootstrap"
+      hash_algorithm: "sha256"
+      canonicalization: "json.dumps(sort_keys=True,separators=(',',':'))"
+  operators_allowed: ["append", "project", "cut"]
+  operators_forbidden: ["update", "delete", "rewrite", "summarize_and_replace", "score_and_train"]
+  validator: "<REPO-SPECIFIC: e.g. tools/verify_chain.py>"

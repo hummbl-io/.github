@@ -1,0 +1,86 @@
+name: Governed PR Check
+
+on:
+  workflow_call:
+    inputs:
+      fail-on-findings:
+        description: "Fail the workflow when report-only findings are present."
+        required: false
+        default: false
+        type: boolean
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: governed-pr-check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  governed-pr-check:
+    runs-on: [self-hosted, Linux, X64, hummbl-ci]
+    steps:
+      - name: Checkout governed check tools
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: hummbl-io/.github
+          path: governed-pr-check-tools
+          persist-credentials: false
+
+      - name: Write PR body
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          printf '%s' "$PR_BODY" > pr-body.md
+
+      - name: Fetch changed files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          gh api "repos/${REPOSITORY}/pulls/${PR_NUMBER}/files?per_page=100" > pr-files.json
+
+      - name: Validate governed PR check tooling source
+        run: |
+          set -euo pipefail
+          PRIMARY_TOOL_PATH="governed-pr-check-tools/.github/scripts/governed_pr_check.py"
+          LEGACY_TOOL_PATH=".github/scripts/governed_pr_check.py"
+
+          if [ -f "$PRIMARY_TOOL_PATH" ]; then
+            echo "[governed-pr-check] tooling path found: $PRIMARY_TOOL_PATH"
+            exit 0
+          fi
+
+          {
+            echo "## Governed PR Check hard-fail"
+            echo "Detected missing required tooling path: $PRIMARY_TOOL_PATH"
+            echo "Reason: wrong workflow revision/tooling source"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ -f "$LEGACY_TOOL_PATH" ]; then
+            echo "::error::workflow hard-fail: wrong workflow revision/tooling source. Expected $PRIMARY_TOOL_PATH but found $LEGACY_TOOL_PATH."
+            echo "::error::This reusable workflow is pinned to a legacy tooling revision that does not include the tool checkout directory."
+            echo "::error::Pin the caller to a fixed SHA that includes the governed-pr-check-tools checkout path (example: b250900...)."
+          else
+            echo "::error::workflow hard-fail: wrong workflow revision/tooling source. Expected $PRIMARY_TOOL_PATH."
+            echo "::error::No legacy path found at $LEGACY_TOOL_PATH either."
+            echo "::error::The governed PR check script is unavailable in this workflow source. Update reusable workflow source before rerunning."
+          fi
+
+          exit 1
+
+      - name: Run governed PR check
+        run: |
+          python3 governed-pr-check-tools/.github/scripts/governed_pr_check.py \
+            --body-file pr-body.md \
+            --files-json pr-files.json \
+            --markdown-output governed-pr-check.md \
+            ${{ inputs.fail-on-findings && '--fail-on-findings' || '' }}
+
+      - name: Add summary
+        run: |
+          cat governed-pr-check.md >> "$GITHUB_STEP_SUMMARY"
