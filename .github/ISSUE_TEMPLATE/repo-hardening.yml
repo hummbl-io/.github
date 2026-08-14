@@ -1,0 +1,47 @@
+name: Repo hardening
+description: Track repository health, defaults, CI, labels, or ownership hardening.
+title: "Repo hardening: "
+labels:
+  - security
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Link the affected public repository.
+    validations:
+      required: true
+  - type: dropdown
+    id: hardening_area
+    attributes:
+      label: Hardening area
+      options:
+        - Templates / intake
+        - CI or required checks
+        - CODEOWNERS / review routing
+        - Labels / board routing
+        - Security or disclosure policy
+        - Archive / metadata / hygiene
+    validations:
+      required: true
+  - type: textarea
+    id: current_state
+    attributes:
+      label: Current state
+      description: Document the observed gap with links or command output.
+    validations:
+      required: true
+  - type: textarea
+    id: desired_state
+    attributes:
+      label: Desired state
+      description: State the operational consequence of the requested change.
+    validations:
+      required: true
+  - type: textarea
+    id: receipt
+    attributes:
+      label: Receipt expectation
+      description: List checks, PRs, audit updates, or owner approvals required.
+    validations:
+      required: true

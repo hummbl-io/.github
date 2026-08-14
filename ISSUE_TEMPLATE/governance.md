@@ -1,4 +1,4 @@
-﻿---
+---
 name: Governance / audit finding
 about: Report a governance, security, or compliance finding
 title: "[GOV] "

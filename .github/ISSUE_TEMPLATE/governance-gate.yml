@@ -1,0 +1,51 @@
+name: Governance gate
+description: Request review for authority, canon, release, or boundary-sensitive work.
+title: "Governance gate: "
+labels:
+  - change:governance
+  - risk:high
+body:
+  - type: dropdown
+    id: gate_type
+    attributes:
+      label: Gate type
+      options:
+        - Authority / ownership
+        - Canon-bearing change
+        - Public/private boundary
+        - Release risk
+        - Exception or waiver
+    validations:
+      required: true
+  - type: dropdown
+    id: boundary
+    attributes:
+      label: Boundary
+      options:
+        - Public
+        - Private
+        - Internal-only
+        - Sensitive / requires review
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision needed
+      description: Name the exact decision, approver role, and blocked merge/action.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link PRs, issues, receipts, checks, policy, or CODEOWNERS context.
+    validations:
+      required: true
+  - type: textarea
+    id: exit_criteria
+    attributes:
+      label: Exit criteria
+      description: State what receipt or approval closes this gate.
+    validations:
+      required: true

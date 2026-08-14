@@ -1,4 +1,4 @@
-﻿# CONSTITUTION.md — .github
+# CONSTITUTION.md — .github
 
 **Status:** v0.1
 **Steward:** HUMMBL Research Institute

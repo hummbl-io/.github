@@ -1,4 +1,4 @@
-﻿## Linked Issue
+## Linked Issue
 
 Closes #
 

@@ -27,16 +27,16 @@ Thank you for your interest in contributing to HUMMBL projects. This is the org-
 | Evidence/research | claim-evidence-ledger, research-source-packets, ai-source-verification |
 | Tool builder | hummbl-governance, base120, arbiter, mcp-server |
 
-New to the org? Start at [hummbl-io/hummbl-dev START_HERE.md](https://github.com/hummbl-io/hummbl-dev/blob/main/START_HERE.md).
+New to the org? Start at [hummbl-io/hummbl-io START_HERE.md](https://github.com/hummbl-io/hummbl-io/blob/main/START_HERE.md).
 
 ## Repo maturity
 
 HUMMBL repos move through four maturity levels:
 
-- **seed** � Early idea. No v0.1 boundary yet. Structure may change without notice. Not ready for outside contributors.
-- **v0.1-packet** � Repo has a v0.1 boundary, prior art, schema, fixtures, and a receipt. Open for docs/schema/fixture contributions and agent-safe work.
-- **active** � Repo ships runnable code and is under continuous development. May or may not be canonical.
-- **canonical** � Audited, stable, and referenced as HUMMBL canon. Changes require operator authority and receipts.
+- **seed** — Early idea. No v0.1 boundary yet. Structure may change without notice. Not ready for outside contributors.
+- **v0.1-packet** — Repo has a v0.1 boundary, prior art, schema, fixtures, and a receipt. Open for docs/schema/fixture contributions and agent-safe work.
+- **active** — Repo ships runnable code and is under continuous development. May or may not be canonical.
+- **canonical** — Audited, stable, and referenced as HUMMBL canon. Changes require operator authority and receipts.
 
 Promotion from v0.1-packet to canonical requires an audit, an operator-authority decision, and a receipt.
 
@@ -59,8 +59,8 @@ If an issue carries the `operator-authority` or `decision-required` label, stop 
 
 The following decisions are pending operator authority. Agents must not auto-complete them:
 
-- **homebrew-hummbl#3** � pending operator decision
-- **mintlify-docs#3** � pending operator decision
+- **homebrew-hummbl#3** — pending operator decision
+- **mintlify-docs#3** — pending operator decision
 
 ## Receipts
 

@@ -8,7 +8,7 @@
 
 ## Where to start
 
-New to the org? Read **[START_HERE.md](https://github.com/hummbl-io/hummbl-dev/blob/main/START_HERE.md)** in `hummbl-io/hummbl-dev` for the fleet index, contributor entry points, and current operator-authority decisions.
+New to the org? Read **[START_HERE.md](https://github.com/hummbl-io/hummbl-io/blob/main/START_HERE.md)** in `hummbl-io/hummbl-io` for the fleet index, contributor entry points, and current operator-authority decisions.
 
 If you are contributing for the first time, read the org-wide **[CONTRIBUTING.md](https://github.com/hummbl-io/.github/blob/main/CONTRIBUTING.md)** for the contributor type table, agent permissions, and receipt requirements.
 

@@ -1,4 +1,4 @@
-﻿# AGENTS.md — .github
+# AGENTS.md — .github
 
 ## Project
 

@@ -1,4 +1,4 @@
-﻿---
+---
 name: Feature request
 about: Propose a new capability
 title: "[FEAT] "

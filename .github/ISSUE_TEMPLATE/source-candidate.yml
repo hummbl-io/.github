@@ -1,0 +1,49 @@
+name: Source candidate
+description: Propose a source, citation, or prior-art candidate for review.
+title: "Source candidate: "
+labels:
+  - source:candidate
+body:
+  - type: dropdown
+    id: boundary
+    attributes:
+      label: Boundary
+      options:
+        - Public
+        - Private
+        - Internal-only
+        - Sensitive / requires review
+    validations:
+      required: true
+  - type: dropdown
+    id: source_status
+    attributes:
+      label: Source status
+      options:
+        - Source candidate only
+        - Prior art
+        - Canon-bearing change
+        - Deprecated/removal
+    validations:
+      required: true
+  - type: input
+    id: source_uri
+    attributes:
+      label: Source URI
+      description: Link to the public source, DOI, repository, or receipt location.
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim or use
+      description: Explain what decision would change if this source is accepted.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limitations
+      description: Include license, provenance, retrieval date, and known limits.
+    validations:
+      required: true

@@ -1,4 +1,4 @@
-﻿# Governance
+# Governance
 
 HUMMBL governance defaults are designed as operational interfaces, not
 ceremonial paperwork.
