@@ -21,3 +21,15 @@ Validation is manual:
 - Preview Markdown changes in GitHub rendering.
 - Confirm issue and PR templates render correctly before broad use.
 - Add CI only if this repo gains generated profile assets, template validation scripts, or release automation.
+
+
+---
+
+## Author
+
+**Reuben Bowlby** — Founder, [HUMMBL](https://github.com/hummbl-io)
+
+- GitHub: [@hummbl-dev](https://github.com/hummbl-dev)
+- X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
+- LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
+- Website: [hummbl.io](https://www.hummbl.io)
