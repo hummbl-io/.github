@@ -8,8 +8,6 @@ on:
         required: false
         default: false
         type: boolean
-  pull_request:
-    types: [opened, edited, synchronize, reopened, ready_for_review]
 
 concurrency:
   group: governed-pr-check-${{ github.event.pull_request.number || github.ref }}
