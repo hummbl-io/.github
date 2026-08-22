@@ -3,7 +3,7 @@ schema: "hummbl-repo-manifest@0.1"
 repo:
   full_name: "hummbl-dev/.github"
   name: ".github"
-  visibility: "public"
+  visibility: "private"
   default_branch: "main"
   status: "active"
 
