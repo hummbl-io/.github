@@ -1,8 +1,8 @@
 # .github
 
-Organization-wide defaults and profile for [HUMMBL](https://github.com/hummbl-dev).
+Organization-wide defaults and profile for [HUMMBL](https://github.com/hummbl-io).
 
-- `profile/README.md` — Org profile displayed on github.com/hummbl-dev
+- `profile/README.md` — Org profile displayed on github.com/hummbl-io
 - `CONTRIBUTING.md` — Default contributing guide for all repos
 - `SECURITY.md` — Default security reporting policy
 - `.github/ISSUE_TEMPLATE/` — Default issue templates for agent handoffs, source candidates, governance gates, repo hardening, public collaboration, bugs, CI failures, docs, repo hygiene, and security follow-up

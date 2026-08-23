@@ -22,7 +22,7 @@
         "trending": null,
         "usage_count": 0
       },
-      "authority_repo": "hummbl-dev/aaa",
+      "authority_repo": "hummbl-io/aaa",
       "definition": "A deterministic enforcement and evidence-emitting boundary between high-level agentic intent and specific system invocation, ensuring that every action is verified and documented with immutable receipts for full auditability.",
       "deprecated_by": null,
       "domain": "execution-boundary",
@@ -32,7 +32,7 @@
         "migrated_at": "2026-03-03T15:19:05.173156Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Does not orchestrate",
@@ -78,7 +78,7 @@
         "migrated_at": "2026-03-03T15:19:05.173202Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Evidence-first",
@@ -123,7 +123,7 @@
         "trending": null,
         "usage_count": 0
       },
-      "authority_repo": "hummbl-dev/base120",
+      "authority_repo": "hummbl-io/base120",
       "definition": "A structured, machine-readable compliance claim that includes pinned versions, evidence hashes, explicit non-claims, and cryptographic signature requirements to enable automated verification of system state and governance adherence.",
       "deprecated_by": null,
       "domain": "compliance",
@@ -133,7 +133,7 @@
         "migrated_at": "2026-03-03T15:19:05.173220Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Hash-addressed evidence",
@@ -172,7 +172,7 @@
         "trending": null,
         "usage_count": 0
       },
-      "authority_repo": "hummbl-dev/base120",
+      "authority_repo": "hummbl-io/base120",
       "definition": "A human-readable narrative compliance claim that is paired with a corresponding Machine-Readable Compliance Claim (MRCC) to provide clear auditability and communication for human operators and stakeholders.",
       "deprecated_by": null,
       "domain": "compliance",
@@ -182,7 +182,7 @@
         "migrated_at": "2026-03-03T15:19:05.173232Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Consistent with MRCC scope",
@@ -223,7 +223,7 @@
         "trending": null,
         "usage_count": 0
       },
-      "authority_repo": "hummbl-dev/base120",
+      "authority_repo": "hummbl-io/base120",
       "definition": "A system that forces explicit action-space enumeration into Necessary, Indicated, and Possible categories to reduce operational drift and enforce rigorous engineering discipline across all agentic and human coordination activities.",
       "deprecated_by": null,
       "domain": "execution-governance",
@@ -233,7 +233,7 @@
         "migrated_at": "2026-03-03T15:19:05.173243Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Action-space emitted for qualifying conversations",
@@ -285,7 +285,7 @@
         "migrated_at": "2026-03-03T15:19:05.173254Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Non-canonical",
@@ -333,7 +333,7 @@
         "migrated_at": "2026-03-03T15:19:05.173264Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Governance baseline frozen",
@@ -372,7 +372,7 @@
         "migrated_at": "2026-03-03T15:19:05.173274Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Frozen at v1",
@@ -412,7 +412,7 @@
         "migrated_at": "2026-03-03T15:19:05.173283Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Design finalized and frozen (v4)",
@@ -484,7 +484,7 @@
         "migrated_at": "2026-03-03T15:19:05.173293Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Deterministic checks preferred",
@@ -530,7 +530,7 @@
         "migrated_at": "2026-03-03T15:19:05.173313Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Reproducible environments",
@@ -574,7 +574,7 @@
         "migrated_at": "2026-03-03T15:19:05.173324Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Focus on automation and toil reduction",
@@ -613,7 +613,7 @@
         "migrated_at": "2026-03-03T15:19:05.173334Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "User-centric design",
@@ -652,7 +652,7 @@
         "migrated_at": "2026-03-03T15:19:05.173344Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Probabilistic output",
@@ -698,7 +698,7 @@
         "migrated_at": "2026-03-03T15:19:05.173354Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Tool boundary is explicit",
@@ -744,7 +744,7 @@
         "migrated_at": "2026-03-03T15:19:05.173364Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "High-throughput batch operation",
@@ -790,7 +790,7 @@
         "migrated_at": "2026-03-03T15:19:05.173374Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Requires peer review",
@@ -835,7 +835,7 @@
         "migrated_at": "2026-03-03T15:19:05.173383Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Follows structured timeline",
@@ -880,7 +880,7 @@
         "migrated_at": "2026-03-03T15:19:05.173392Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Feature-frozen",
@@ -925,7 +925,7 @@
         "migrated_at": "2026-03-03T15:19:05.173402Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Non-deterministic by nature",
@@ -970,7 +970,7 @@
         "migrated_at": "2026-03-03T15:19:05.173416Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Time-scoped",
@@ -1034,7 +1034,7 @@
         "migrated_at": "2026-03-03T15:19:05.173425Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Signed delegation context",
@@ -1091,7 +1091,7 @@
         "migrated_at": "2026-03-03T15:19:05.173434Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Cryptographically signed",
@@ -1138,7 +1138,7 @@
         "migrated_at": "2026-03-03T15:19:05.173444Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Short-lived",
@@ -1190,7 +1190,7 @@
         "migrated_at": "2026-03-03T15:19:05.173458Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Requires ACK or explicit decision"
@@ -1245,7 +1245,7 @@
         "migrated_at": "2026-03-03T15:19:05.173468Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Receipt confirmation"
@@ -1295,7 +1295,7 @@
         "migrated_at": "2026-03-03T15:19:05.173479Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Informational only"
@@ -1345,7 +1345,7 @@
         "migrated_at": "2026-03-03T15:19:05.173493Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Requires explicit unblock"
@@ -1390,7 +1390,7 @@
         "migrated_at": "2026-03-03T15:19:05.173502Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Committed state",
@@ -1441,7 +1441,7 @@
         "migrated_at": "2026-03-03T15:19:05.173511Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Response required"
@@ -1486,7 +1486,7 @@
         "migrated_at": "2026-03-03T15:19:05.173519Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Achievement marker",
@@ -1532,7 +1532,7 @@
         "migrated_at": "2026-03-03T15:19:05.173524Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Peer-to-peer semantics"
@@ -1582,7 +1582,7 @@
         "migrated_at": "2026-03-03T15:19:05.173529Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "User-centric",
@@ -1626,7 +1626,7 @@
         "migrated_at": "2026-03-03T15:19:05.173534Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Presentation-only (logic-free)",
@@ -1665,7 +1665,7 @@
         "migrated_at": "2026-03-03T15:19:05.173539Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Browser-enforced security",
@@ -1704,7 +1704,7 @@
         "migrated_at": "2026-03-03T15:19:05.173544Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Spec-driven",
@@ -1763,7 +1763,7 @@
         "migrated_at": "2026-03-03T15:19:05.173552Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Pre-execution",
@@ -1815,7 +1815,7 @@
         "migrated_at": "2026-03-03T15:19:05.173557Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Absolute obligation",
@@ -1859,7 +1859,7 @@
         "migrated_at": "2026-03-03T15:19:05.173562Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Strong recommendation",
@@ -1903,7 +1903,7 @@
         "migrated_at": "2026-03-03T15:19:05.173567Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Evidence-backed",
@@ -1952,7 +1952,7 @@
         "migrated_at": "2026-03-03T15:19:05.173577Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Evidence-backed",
@@ -2001,7 +2001,7 @@
         "migrated_at": "2026-03-03T15:19:05.173585Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Evidence-attached",
@@ -2050,7 +2050,7 @@
         "migrated_at": "2026-03-03T15:19:05.173591Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Pre-commitment",
@@ -2094,7 +2094,7 @@
         "migrated_at": "2026-03-03T15:19:05.173596Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Post-generation",
@@ -2143,7 +2143,7 @@
         "migrated_at": "2026-03-03T15:19:05.173600Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Unidirectional",
@@ -2181,7 +2181,7 @@
         "migrated_at": "2026-03-03T15:19:05.173605Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Line-delimited",
@@ -2219,7 +2219,7 @@
         "migrated_at": "2026-03-03T15:19:05.173610Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Geographically distributed",
@@ -2258,7 +2258,7 @@
         "migrated_at": "2026-03-03T15:19:05.173615Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Versioned",
@@ -2308,7 +2308,7 @@
         "migrated_at": "2026-03-03T15:19:05.173619Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Hash-addressed",
@@ -2360,7 +2360,7 @@
         "migrated_at": "2026-03-03T15:19:05.173624Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Cryptographically signed",
@@ -2409,7 +2409,7 @@
         "migrated_at": "2026-03-03T15:19:05.173632Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Stateless",
@@ -2447,7 +2447,7 @@
         "migrated_at": "2026-03-03T15:19:05.173640Z",
         "migrated_from": "LEGACY_EXEMPTIONS.v0.1.txt",
         "ref": "lexicon-v0.1.0",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "Deterministic",
@@ -2489,7 +2489,7 @@
       "introduced_by": {
         "date": "2026-01-01",
         "ref": "abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123",
-        "repo": "hummbl-dev/founder-mode"
+        "repo": "hummbl-io/founder-mode"
       },
       "invariants": [
         "No longer supported",

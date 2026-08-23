@@ -1,9 +1,9 @@
 # KRINEIA.md — <repo>
 
-> **This is a starter template from `hummbl-dev/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
+> **This is a starter template from `hummbl-io/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
 >
-> Canonical standard: `hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
-> Canonical receipt schema: `hummbl-dev/krineia/RECEIPT_SCHEMA.md`
+> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
+> Canonical receipt schema: `hummbl-io/krineia/RECEIPT_SCHEMA.md`
 >
 > This file is a **repo-local governance manifest**. It does **not** redefine the receipt schema. Repo-specific data belongs inside receipt `state`, never as new top-level envelope fields. The v0.1 envelope has exactly six top-level fields: `id`, `time`, `state`, `drift`, `prev_hash`, `hash`.
 
@@ -12,7 +12,7 @@ krineia_manifest_version: "0.1"
 schema: "krineia-manifest@0.1"
 
 repo:
-  full_name: "hummbl-dev/<repo>"
+  full_name: "hummbl-io/<repo>"
   default_branch: "main"
   visibility: "<public|private>"
 
@@ -68,7 +68,7 @@ related_docs:
   readme: "README.md"
   agents: "AGENTS.md"
   constitution: "CONSTITUTION.md"
-  receipt_schema: "hummbl-dev/krineia/RECEIPT_SCHEMA.md"
+  receipt_schema: "hummbl-io/krineia/RECEIPT_SCHEMA.md"
 
 last_reviewed: "YYYY-MM-DD"
 ---

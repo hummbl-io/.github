@@ -11,4 +11,4 @@ If you discover a security vulnerability in any HUMMBL project, please report it
 
 ## Scope
 
-This policy covers all public repositories under the [hummbl-dev](https://github.com/hummbl-dev) organization.
+This policy covers all public repositories under the [hummbl-io](https://github.com/hummbl-io) organization.

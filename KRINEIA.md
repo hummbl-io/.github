@@ -8,7 +8,7 @@ krineia_manifest_version: "0.1"
 schema: "krineia-manifest@0.1"
 
 repo:
-  full_name: "hummbl-dev/.github"
+  full_name: "hummbl-io/.github"
   default_branch: "main"
   visibility: "private"
 

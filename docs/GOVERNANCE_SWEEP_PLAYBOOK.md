@@ -1,6 +1,6 @@
 # Governance Sweep Playbook
 
-Operational playbook for fleet-wide governance sweeps across `hummbl-dev` repositories.
+Operational playbook for fleet-wide governance sweeps across `hummbl-io` repositories.
 
 ## .gitignore Tailoring
 
@@ -20,7 +20,7 @@ must be tailored to the repository's primary language/stack, not applied uniform
 
 ### Process
 
-1. Identify the repo's primary language via `gh api repos/hummbl-dev/{repo}/languages`
+1. Identify the repo's primary language via `gh api repos/hummbl-io/{repo}/languages`
 2. Select the appropriate template from the mapping above
 3. Merge with any repo-specific ignores (check for custom patterns in the existing `.gitignore`)
 4. Apply the tailored `.gitignore`
@@ -42,7 +42,7 @@ For each active public repo, verify:
 4. Force pushes are disabled
 5. Branch deletions are disabled
 
-Use: `gh api repos/hummbl-dev/{repo}/branches/main/protection`
+Use: `gh api repos/hummbl-io/{repo}/branches/main/protection`
 
 ## Stale Branch Cleanup
 

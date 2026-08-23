@@ -1,7 +1,7 @@
 # Self-Hosted Runner Label Convention
 
 **Status:** Active — 2026-08-12
-**Scope:** All self-hosted runners in the `hummbl-dev-org` GitHub organization.
+**Scope:** All self-hosted runners in the `hummbl-io-org` GitHub organization.
 
 ## Why labels matter
 
@@ -82,7 +82,7 @@ Labels are set via the GitHub API or runner `config.sh`:
 
 ```bash
 # Via API (org-level runners)
-gh api orgs/hummbl-dev-org/actions/runners/<id>/labels -X PUT \
+gh api orgs/hummbl-io-org/actions/runners/<id>/labels -X PUT \
   --input labels.json
 
 # Via config.sh (on the runner machine)

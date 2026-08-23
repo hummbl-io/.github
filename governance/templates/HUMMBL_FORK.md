@@ -1,8 +1,8 @@
 # HUMMBL_FORK.md — <repo>
 
-> **This is a starter template from `hummbl-dev/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder. Delete this banner.**
+> **This is a starter template from `hummbl-io/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder. Delete this banner.**
 >
-> Canonical standard: `hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md` §5.4
+> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md` §5.4
 
 ## Fork boundary
 

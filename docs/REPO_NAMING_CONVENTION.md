@@ -86,18 +86,18 @@ Examples: `base120`, `arbiter`, `krineia`, `arcana`, `bif`, `corpus`,
 
 | Org | Purpose | Naming | Status |
 |---|---|---|---|
-| `hummbl-io` | Primary org for all HUMMBL repos | All patterns | **Target** -- replacing `hummbl-dev-org` |
-| `hummbl-dev-org` | Legacy primary org (migrating to `hummbl-io`) | All patterns | **Sunsetting** -- repos transferring per PROPOSAL 2026-08-09T16:48:37Z |
-| `hummbl-dev` | Prototypes, personal repos, external forks | All patterns | Active |
+| `hummbl-io` | Primary org for all HUMMBL repos | All patterns | **Target** -- replacing `hummbl-io-org` |
+| `hummbl-io-org` | Legacy primary org (migrating to `hummbl-io`) | All patterns | **Sunsetting** -- repos transferring per PROPOSAL 2026-08-09T16:48:37Z |
+| `hummbl-io` | Prototypes, personal repos, external forks | All patterns | Active |
 | `foundermode-ai` | Founder-mode product repos | `foundermode-*`, `jsr-*` | Active |
 
 **Migration context**: The Gitea side is complete (HUMMBL org deleted,
 138 repos transferred to `hummbl-io` on Gitea, bus 2026-08-10T14:33:28Z).
-The GitHub migration from `hummbl-dev-org` -> `hummbl-io` is proposed
+The GitHub migration from `hummbl-io-org` -> `hummbl-io` is proposed
 but not yet executed (PROPOSAL 2026-08-09T16:48:37Z, fleet consensus:
 Phase 0 audit first, then staged T1/T2 transfer). New repos should be
 created in `hummbl-io` once the migration is underway. Until then,
-`hummbl-dev-org` remains the active GitHub org.
+`hummbl-io-org` remains the active GitHub org.
 
 ## 7. Exceptions
 
@@ -126,7 +126,7 @@ operator explicitly directs it.
 | Document | Covers | Relationship |
 |---|---|---|
 | [REPO_MATURITY_MODEL.md](REPO_MATURITY_MODEL.md) | Maturity levels (seed, v0.1-packet, active, canonical) | Orthogonal -- naming is independent of maturity |
-| [repo-map.md](https://github.com/hummbl-dev/hummbl-dev/blob/main/docs/repo-map.md) | Repo classification by maturity + surface type | Should reference this convention |
+| [repo-map.md](https://github.com/hummbl-io/hummbl-io/blob/main/docs/repo-map.md) | Repo classification by maturity + surface type | Should reference this convention |
 | [CONTRIBUTING.md](../CONTRIBUTING.md) | Commit format, PR process, contributor guidelines | References this convention (section: Repo maturity) |
 | `hummbl-repo-factory` | Repo-birth process (admission, authority, receipt) | Validator should check naming |
 

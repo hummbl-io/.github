@@ -1,6 +1,6 @@
 # Contributing to HUMMBL
 
-Thank you for your interest in contributing to HUMMBL projects. This is the org-wide contributing guide for all repos in `hummbl-dev` that don't ship their own `CONTRIBUTING.md`.
+Thank you for your interest in contributing to HUMMBL projects. This is the org-wide contributing guide for all repos in `hummbl-io` that don't ship their own `CONTRIBUTING.md`.
 
 ## Guidelines
 
@@ -27,7 +27,7 @@ Thank you for your interest in contributing to HUMMBL projects. This is the org-
 | Evidence/research | claim-evidence-ledger, research-source-packets, ai-source-verification |
 | Tool builder | hummbl-governance, base120, arbiter, mcp-server |
 
-New to the org? Start at [hummbl-dev/hummbl-dev START_HERE.md](https://github.com/hummbl-dev/hummbl-dev/blob/main/START_HERE.md).
+New to the org? Start at [hummbl-io/hummbl-io START_HERE.md](https://github.com/hummbl-io/hummbl-io/blob/main/START_HERE.md).
 
 ## Repository naming
 

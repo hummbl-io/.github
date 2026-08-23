@@ -14,7 +14,7 @@
 No build or install step. Clone and edit Markdown directly:
 
 ```bash
-git clone https://github.com/hummbl-dev/.github.git
+git clone https://github.com/hummbl-io/.github.git
 cd .github
 ```
 

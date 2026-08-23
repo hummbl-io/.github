@@ -35,7 +35,7 @@ permissions:
 
 jobs:
   governed-pr-check:
-    uses: hummbl-dev/.github/.github/workflows/governed-pr-check.yml@main
+    uses: hummbl-io/.github/.github/workflows/governed-pr-check.yml@main
     with:
       fail-on-findings: false
 ```

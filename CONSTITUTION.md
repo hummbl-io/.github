@@ -8,7 +8,7 @@
 
 ## 1. Identity
 
-`hummbl-dev/.github` — HUMMBL organization profile
+`hummbl-io/.github` — HUMMBL organization profile
 
 - **Class:** library
 - **Visibility:** public
@@ -16,7 +16,7 @@
 
 ## 2. Scope
 
-This constitution operates under the HUMMBL Repo Standard (`hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`). This constitution may be stricter, never weaker.
+This constitution operates under the HUMMBL Repo Standard (`hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`). This constitution may be stricter, never weaker.
 
 ## 3. Protected invariants
 

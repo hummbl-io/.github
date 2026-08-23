@@ -23,7 +23,7 @@ away from duplicate casing. Do not change one without changing the other.
 
 ## Inheritance And Overrides
 
-- Defaults in `hummbl-dev/.github` apply only when a target repository does not
+- Defaults in `hummbl-io/.github` apply only when a target repository does not
   define the same local community-health file.
 - A target repo with a local `.github/ISSUE_TEMPLATE/` directory may override
   or hide default issue forms.

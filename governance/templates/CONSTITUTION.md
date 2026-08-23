@@ -1,8 +1,8 @@
 # CONSTITUTION.md — <repo>
 
-> **This is a starter template from `hummbl-dev/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
+> **This is a starter template from `hummbl-io/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
 >
-> Canonical standard: `hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
+> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
 
 **Status:** draft v0.1
 **Steward:** <steward>
@@ -11,7 +11,7 @@
 
 ## 1. Identity
 
-`hummbl-dev/<repo>` — <one-sentence identity>.
+`hummbl-io/<repo>` — <one-sentence identity>.
 
 ## 2. Scope
 
@@ -21,7 +21,7 @@ Out of scope: <REPO-SPECIFIC: what this repo does not govern>.
 
 ## 3. Higher authority
 
-This repo constitution operates under the higher-authority operating-environment constitution (<REPO-SPECIFIC: path on the host, e.g. `C:\_governance\OPERATING_ENVIRONMENT_CONSTITUTION.md`>) and the HUMMBL Repo Standard (`hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`). This constitution may be stricter than both, never weaker.
+This repo constitution operates under the higher-authority operating-environment constitution (<REPO-SPECIFIC: path on the host, e.g. `C:\_governance\OPERATING_ENVIRONMENT_CONSTITUTION.md`>) and the HUMMBL Repo Standard (`hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`). This constitution may be stricter than both, never weaker.
 
 ## 4. Protected invariants
 

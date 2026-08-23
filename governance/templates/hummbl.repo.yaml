@@ -1,14 +1,14 @@
 # hummbl.repo.yaml — <repo>
 #
-# Starter template from hummbl-dev/.github/governance/templates/.
+# Starter template from hummbl-io/.github/governance/templates/.
 # Do not copy verbatim. Replace every <repo>, <...> placeholder.
-# Schema: hummbl-dev/hummbl-governance/schemas/hummbl-repo-manifest.schema.json
-# Standard: hummbl-dev/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md
+# Schema: hummbl-io/hummbl-governance/schemas/hummbl-repo-manifest.schema.json
+# Standard: hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md
 
 schema: "hummbl-repo-manifest@0.1"
 
 repo:
-  full_name: "hummbl-dev/<repo>"
+  full_name: "hummbl-io/<repo>"
   name: "<repo>"
   visibility: "<public|private>"
   default_branch: "main"

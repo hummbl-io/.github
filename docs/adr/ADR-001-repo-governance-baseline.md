@@ -9,7 +9,7 @@
 
 ## Context
 
-Audit found `hummbl-dev/.github` missing the core governance artifact stack.
+Audit found `hummbl-io/.github` missing the core governance artifact stack.
 
 ## Decision
 

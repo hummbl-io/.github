@@ -9,7 +9,7 @@ This repo holds organization-wide defaults and the public profile for the HUMMBL
 Every repo in the org inherits these defaults unless it provides its own override. This makes the .github repo the single point of truth for cross-cutting concerns that apply to the entire fleet.
 
 ## 2. Conceptual vocabulary
-- **Org profile** — profile/README.md displayed on github.com/hummbl-dev.
+- **Org profile** — profile/README.md displayed on github.com/hummbl-io.
 - **Fleet labels** — shared label definitions (docs/FLEET_LABELS.md) for agent and maintainer triage.
 - **Default template** — issue or PR template applied to repos without their own.
 - **Security policy** — SECURITY.md defining vulnerability reporting for all repos.
