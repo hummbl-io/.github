@@ -13,7 +13,7 @@ repo:
   visibility: "private"
 
 authority:
-  steward: "HUMMBL Research Institute"
+  steward: "HUMMBL, LLC"
   approving_human: "Reuben Bowlby"
   source_of_record: "git"
   receipt_authority: "external_observer"
