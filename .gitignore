@@ -4,3 +4,12 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Secrets — never commit env files or credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
