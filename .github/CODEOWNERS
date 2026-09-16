@@ -1,4 +1,5 @@
-* @hummbl-agent
-/.github/workflows/ @hummbl-agent
-/docs/ @hummbl-agent
-*.md @hummbl-agent
+# hummbl-dev is the only account in hummbl-io (org owner).
+# No other users or teams may be listed. See docs/ACCESS-POLICY.md.
+# Do not enable "Require review from Code Owners": authors cannot approve
+# their own pull requests, so it would block every merge.
+* @hummbl-dev
