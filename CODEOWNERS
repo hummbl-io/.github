@@ -1,8 +1,0 @@
-﻿# CODEOWNERS — hummbl-io/.github
-CONSTITUTION.md          @reubenbowlby
-KRINEIA.md               @reubenbowlby
-hummbl.repo.yaml         @reubenbowlby
-CODEOWNERS               @reubenbowlby
-_receipts/               @reubenbowlby
-docs/adr/                @reubenbowlby
-*                        @reubenbowlby
