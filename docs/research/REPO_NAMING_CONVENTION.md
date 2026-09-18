@@ -127,7 +127,7 @@ operator explicitly directs it.
 |---|---|---|
 | [REPO_MATURITY_MODEL.md](REPO_MATURITY_MODEL.md) | Maturity levels (seed, v0.1-packet, active, canonical) | Orthogonal -- naming is independent of maturity |
 | [repo-map.md](https://github.com/hummbl-io/hummbl-io/blob/main/docs/repo-map.md) | Repo classification by maturity + surface type | Should reference this convention |
-| [CONTRIBUTING.md](../CONTRIBUTING.md) | Commit format, PR process, contributor guidelines | References this convention (section: Repo maturity) |
+| [CONTRIBUTING.md](../../CONTRIBUTING.md) | Commit format, PR process, contributor guidelines | References this convention (section: Repo maturity) |
 | `hummbl-repo-factory` | Repo-birth process (admission, authority, receipt) | Validator should check naming |
 
 ## 10. Audit

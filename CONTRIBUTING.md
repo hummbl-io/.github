@@ -68,7 +68,7 @@ Every PR that touches governance-bearing content must include a receipt. A recei
 
 ## Labels
 
-Label meanings are defined in [docs/FLEET_LABELS.md](docs/FLEET_LABELS.md). Use labels to route work, signal agent safety, and mark authority requirements. Key labels for contributors: `agent-safe`, `agent-hold`, `operator-authority`, `decision-required`, `evidence-needed`, `v0.1-packet`, `canonical-candidate`.
+Label meanings are defined in [docs/FLEET_LABELS.md](docs/research/FLEET_LABELS.md). Use labels to route work, signal agent safety, and mark authority requirements. Key labels for contributors: `agent-safe`, `agent-hold`, `operator-authority`, `decision-required`, `evidence-needed`, `v0.1-packet`, `canonical-candidate`.
 
 ## Questions
 

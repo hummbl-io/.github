@@ -54,7 +54,7 @@ HUMMBL repos move through three maturity levels:
 - **v0.1-packet** - Repo has a v0.1 boundary, prior art, schema, fixtures, and a receipt. Open for docs/schema/fixture contributions and agent-safe work. Not yet canonical.
 - **canonical** - Audited, stable, and referenced as HUMMBL canon. Changes require operator authority and receipts. `hummbl-governance`, `base120`, and `mcp-server` are canonical.
 
-A repo promoted from v0.1-packet to canonical requires an audit, an operator-authority decision, and a receipt. See `docs/FLEET_LABELS.md` for the `canonical-candidate` and `v0.1-packet` labels.
+A repo promoted from v0.1-packet to canonical requires an audit, an operator-authority decision, and a receipt. See `docs/research/FLEET_LABELS.md` for the `canonical-candidate` and `v0.1-packet` labels.
 
 ---
 
