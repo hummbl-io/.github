@@ -14,7 +14,7 @@ ceremonial paperwork.
 
 Default issue forms and PR templates should collect only fields that affect
 routing, review, CI, board state, or audit receipts. See
-`docs/GOVERNED_THROUGHPUT_DEFAULTS.md`.
+`docs/research/GOVERNED_THROUGHPUT_DEFAULTS.md`.
 
 ## Overrides
 

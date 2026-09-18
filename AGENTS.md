@@ -6,7 +6,7 @@
 
 ## Scope
 
-- In scope: Org profile (`profile/README.md`), default `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CODEOWNERS`, issue templates (`.github/ISSUE_TEMPLATE/`), `pull_request_template.md`, shared label definitions (`docs/FLEET_LABELS.md`), governance defaults under `governance/`
+- In scope: Org profile (`profile/README.md`), default `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `CODEOWNERS`, issue templates (`.github/ISSUE_TEMPLATE/`), `pull_request_template.md`, shared label definitions (`docs/research/FLEET_LABELS.md`), governance defaults under `governance/`
 - Out of scope: Per-repo CI workflows, package code, runtime logic, anything that belongs in a specific repo
 
 ## Setup
@@ -24,7 +24,7 @@ No automated test suite. Validation is manual:
 
 - Preview Markdown changes in GitHub rendering
 - Confirm issue and PR templates render correctly before broad use
-- Verify label definitions in `docs/FLEET_LABELS.md` match actual org labels
+- Verify label definitions in `docs/research/FLEET_LABELS.md` match actual org labels
 
 ## Conventions
 

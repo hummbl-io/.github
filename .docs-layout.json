@@ -1,0 +1,12 @@
+{
+  "schema": "hummbl.docs-layout.v1",
+  "root_allow": [
+    "GOVERNANCE.md",
+    "KRINEIA.md",
+    "PULL_REQUEST_TEMPLATE.md",
+    "SUPPORT.md"
+  ],
+  "exempt_dirs": [
+    "_receipts"
+  ]
+}
