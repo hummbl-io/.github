@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070c18" />
+      <stop offset="50%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#080e1e" />
+    </linearGradient>
+
+    <!-- Subtle Dot Grid (No diagonal slashes) -->
+    <pattern id="dot-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1" fill="#334155" opacity="0.3" />
+    </pattern>
+
+    <!-- Card Shadow -->
+    <filter id="card-depth" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="280" rx="14" fill="url(#bg-grad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect width="1200" height="280" rx="14" fill="url(#dot-grid)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="1100" cy="40" r="140" fill="#0284c7" opacity="0.12" filter="blur(40px)" />
+  <circle cx="100" cy="240" r="120" fill="#6366f1" opacity="0.08" filter="blur(40px)" />
+
+  <!-- Header Section -->
+  <g transform="translate(60, 50)">
+    <!-- Logo Text -->
+    <text x="0" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="900" fill="#ffffff" letter-spacing="2">HUMMBL</text>
+    
+    <!-- Dev Showcase Badge Pill -->
+    <g transform="translate(165, 8)">
+      <rect width="185" height="30" rx="6" fill="#0369a1" fill-opacity="0.3" stroke="#0ea5e9" stroke-width="1" />
+      <text x="92" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#38bdf8" text-anchor="middle" letter-spacing="1">DEVELOPER SHOWCASE</text>
+    </g>
+
+    <!-- Subtitle -->
+    <text x="0" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="400" fill="#94a3b8">
+      Deterministic Runtime Safety, Cognitive Reasoning Models &amp; Formal Verification for Multi-Agent Fleets
+    </text>
+  </g>
+
+  <!-- Metric Badges -->
+  <g transform="translate(60, 150)" filter="url(#card-depth)">
+    <!-- Badge 1: Tests -->
+    <g transform="translate(0, 0)">
+      <rect width="250" height="85" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+      <text x="22" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#38bdf8">7,600+</text>
+      <text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">Validation Tests</text>
+    </g>
+
+    <!-- Badge 2: Zero Deps -->
+    <g transform="translate(275, 0)">
+      <rect width="250" height="85" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+      <text x="22" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#34d399">Zero (stdlib)</text>
+      <text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">Runtime Dependencies</text>
+    </g>
+
+    <!-- Badge 3: Base120 -->
+    <g transform="translate(550, 0)">
+      <rect width="250" height="85" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+      <text x="22" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#c084fc">Base120</text>
+      <text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">Reasoning Models</text>
+    </g>
+
+    <!-- Badge 4: Lean 4 -->
+    <g transform="translate(825, 0)">
+      <rect width="250" height="85" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.2" />
+      <text x="22" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" fill="#fbbf24">Lean 4 (0 sorry)</text>
+      <text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#94a3b8">Formal Proof Kernel</text>
+    </g>
+  </g>
+</svg>
