@@ -1,82 +1,118 @@
 # HUMMBL
 
-**HUMMBL is an open-source governance framework for multi-agent AI systems.** It provides delegation tokens, circuit breakers, kill switches, and append-only audit logging as Python-stdlib-only primitives -- no third-party runtime dependencies. Built for teams running production AI agent fleets who need deterministic safety controls, not probabilistic guardrails.
+**Structured thinking at fleet scale. One operator, governed agents, any domain.**
 
-`2027 collected tests` | `120 mental models` | `0 runtime deps` | `Python 3.11-3.14` | `pip install hummbl-governance` | `Production since 2024`
+HUMMBL is open-source infrastructure for governed agent fleets: a coordination bus, governance primitives (kill switches, circuit breakers, delegation tokens, verifiable receipts), executable mental models (Base120), and a cognition layer that runs inside your Python environment.
 
----
-
-## Where to start
-
-New to the org? Read **[START_HERE.md](https://github.com/hummbl-io/hummbl-io/blob/main/START_HERE.md)** in `hummbl-io/hummbl-io` for the fleet index, contributor entry points, and current operator-authority decisions.
-
-If you are contributing for the first time, read the org-wide **[CONTRIBUTING.md](https://github.com/hummbl-io/.github/blob/main/CONTRIBUTING.md)** for the contributor type table, agent permissions, and receipt requirements.
+`51 Implemented Primitives` | `14 Kernel Invariants` | `7 Doctrine Invariants` | `3,500+ Tests` | `0 Runtime Dependencies` | `Python 3.11–3.14` | `GitHub Enterprise`
 
 ---
 
-## Projects
+## Canonical Open-Source Monorepo
 
-### Canonical / active
+All canonical HUMMBL open-source Python packages are maintained and released from a single public monorepo:
 
-| Project | What problem it solves | |
-|---------|----------------------|---|
-| **[hummbl-governance](https://github.com/hummbl-io/hummbl-governance)** | Enforces agent permissions, cost budgets, and kill-switch authority in Python with 2027 collected tests and zero runtime dependencies. `pip install hummbl-governance` | [![PyPI](https://img.shields.io/pypi/v/hummbl-governance)](https://pypi.org/project/hummbl-governance/) [![Python](https://img.shields.io/pypi/pyversions/hummbl-governance)](https://pypi.org/project/hummbl-governance/) [![License](https://img.shields.io/github/license/hummbl-io/hummbl-governance)](https://github.com/hummbl-io/hummbl-governance/blob/main/LICENSE) |
-| **[base120](https://github.com/hummbl-io/base120)** | Gives AI agents 120 validated mental models for structured reasoning with operator algebra and contract validation CLI. | [![License](https://img.shields.io/github/license/hummbl-io/base120)](https://github.com/hummbl-io/base120/blob/main/LICENSE) |
-| **[mcp-server](https://github.com/hummbl-io/mcp-server)** | Exposes Base120 frameworks to Claude, ChatGPT, and other LLMs via Model Context Protocol. | [![License](https://img.shields.io/github/license/hummbl-io/mcp-server)](https://github.com/hummbl-io/mcp-server/blob/main/LICENSE) |
-| **[hummbl-agent](https://github.com/hummbl-io/hummbl-agent)** | Provides registry-first deterministic agent lifecycle management. | [![License](https://img.shields.io/github/license/hummbl-io/hummbl-agent)](https://github.com/hummbl-io/hummbl-agent/blob/main/LICENSE) |
-| **[arbiter](https://github.com/hummbl-io/arbiter)** | Agent-aware code quality scoring -- cyclomatic complexity, dependency analysis, test coverage, governance compliance. Grades repos A through F with evidence-backed findings. | [![License](https://img.shields.io/github/license/hummbl-io/arbiter)](https://github.com/hummbl-io/arbiter/blob/main/LICENSE) |
-| **[hummbl-skills](https://github.com/hummbl-io/hummbl-skills)** | HUMMBL Agent Skills - canonical skill definitions, CI-validated SKILL.md files, skill creation templates, and cross-agent skill export tooling. | [![License](https://img.shields.io/github/license/hummbl-io/hummbl-skills)](https://github.com/hummbl-io/hummbl-skills/blob/main/LICENSE) |
-| **hummbl-transparency** *(private repository)* | HUMMBL AI Transparency Registry - structured, versioned, evidence-backed vendor prompt auditing, model behavior documentation, and system prompt change tracking. | Private |
-| **[governed-compression](https://github.com/hummbl-io/governed-compression)** | Governed vector and KV-cache compression research - CPU reference, reproducible benchmarks, tuple-based experiment logging. | [![License](https://img.shields.io/github/license/hummbl-io/governed-compression)](https://github.com/hummbl-io/governed-compression/blob/main/LICENSE) |
-| **[hummbl-bibliography](https://github.com/hummbl-io/hummbl-bibliography)** | HUMMBL Bibliography - provenance corpus, BibTeX citations, and position papers for Base120, HCC, BKI, and AI governance research. | [![License](https://img.shields.io/github/license/hummbl-io/hummbl-bibliography)](https://github.com/hummbl-io/hummbl-bibliography/blob/main/LICENSE) |
+### **[hummbl-io/oss](https://github.com/hummbl-io/oss)**
 
-### v0.1-packet fleet
-
-These repos have a v0.1 boundary, prior art, schema, fixtures, and a receipt. They are open for docs/schema/fixture contributions and agent-safe work.
-
-| Category | Repos |
-|----------|-------|
-| Agent engineering | [agent-runtime-governance](https://github.com/hummbl-io/agent-runtime-governance), [agent-handoffs](https://github.com/hummbl-io/agent-handoffs), [agent-control-plane-patterns](https://github.com/hummbl-io/agent-control-plane-patterns) |
-| Governance / policy | [governance-as-code](https://github.com/hummbl-io/governance-as-code), [policy-as-code](https://github.com/hummbl-io/policy-as-code), [compliance-as-code](https://github.com/hummbl-io/compliance-as-code) |
-| Package / release | [packages](https://github.com/hummbl-io/packages), [homebrew-tap](https://github.com/hummbl-io/homebrew-tap), [scoop-bucket](https://github.com/hummbl-io/scoop-bucket), [winget-manifests](https://github.com/hummbl-io/winget-manifests), [nix](https://github.com/hummbl-io/nix) |
-| Evidence / research | [claim-evidence-ledger](https://github.com/hummbl-io/claim-evidence-ledger), [research-source-packets](https://github.com/hummbl-io/research-source-packets), [ai-source-verification](https://github.com/hummbl-io/ai-source-verification) |
-| Tool builder | [hummbl-governance](https://github.com/hummbl-io/hummbl-governance), [base120](https://github.com/hummbl-io/base120), [arbiter](https://github.com/hummbl-io/arbiter), [mcp-server](https://github.com/hummbl-io/mcp-server) |
-
-Unlike LangChain and CrewAI (which focus on agent orchestration) or Microsoft's agent toolkits (which target Azure-hosted workflows), HUMMBL is a governance-only layer that works with any orchestrator and has zero vendor lock-in.
+| Package | Status | PyPI | Description |
+| :--- | :--- | :--- | :--- |
+| **`hummbl-governance`** | **Live 1.4.2** *(1.5.0 in tree)* | [![PyPI](https://img.shields.io/pypi/v/hummbl-governance)](https://pypi.org/project/hummbl-governance/) | Deterministic runtime safety primitives: kill switches (4 modes), circuit breakers, cost governors, HMAC delegation tokens. 3,500+ tests, stdlib-only. |
+| **`base120`** | **Live 3.0.3** | [![PyPI](https://img.shields.io/pypi/v/base120)](https://pypi.org/project/base120/) | 120 validated mental models across 6 transformation families (Perspective, Inversion, Composition, Decomposition, Recursion, Systems) with operator algebra CLI. |
+| **`hummbl-bus`** | **Live 0.2.0** | [![PyPI](https://img.shields.io/pypi/v/hummbl-bus)](https://pypi.org/project/hummbl-bus/) | Secure, append-only TSV multi-agent coordination bus protocol. |
+| **`hummbl-cognition`** | **Live 0.1.0** | [![PyPI](https://img.shields.io/pypi/v/hummbl-cognition)](https://pypi.org/project/hummbl-cognition/) | Cognitive Ledger Protocol (CLP) and Open Brain server for shared agent memory and provenance. |
+| **`hummbl-tuples`** | **Live 0.2.2** | [![PyPI](https://img.shields.io/pypi/v/hummbl-tuples)](https://pypi.org/project/hummbl-tuples/) | Typed Tuples governance model. |
+| **`hummbl-bif`** | **Live 1.0.1** | [![PyPI](https://img.shields.io/pypi/v/hummbl-bif)](https://pypi.org/project/hummbl-bif/) | Batch Ingestion Framework for systematic technical knowledge acquisition. |
+| **`governed-compression`** | **Live 0.1.0** | [![PyPI](https://img.shields.io/pypi/v/governed-compression)](https://pypi.org/project/governed-compression/) | Governed vector and KV-cache compression research with reproducible benchmarks. |
 
 ---
 
-## Repo maturity
+## Public Repositories
 
-HUMMBL repos move through three maturity levels:
+In addition to the central monorepo, HUMMBL maintains dedicated public repositories for focused open-source tooling and datasets:
 
-- **seed** - Early idea. No v0.1 boundary yet. Structure may change without notice. Not ready for outside contributors.
-- **v0.1-packet** - Repo has a v0.1 boundary, prior art, schema, fixtures, and a receipt. Open for docs/schema/fixture contributions and agent-safe work. Not yet canonical.
-- **canonical** - Audited, stable, and referenced as HUMMBL canon. Changes require operator authority and receipts. `hummbl-governance`, `base120`, and `mcp-server` are canonical.
-
-A repo promoted from v0.1-packet to canonical requires an audit, an operator-authority decision, and a receipt. See `docs/research/FLEET_LABELS.md` for the `canonical-candidate` and `v0.1-packet` labels.
-
----
-
-## FAQ
-
-**Q: What is HUMMBL?**
-A: HUMMBL is an open-source Python framework for governing multi-agent AI systems. It provides delegation tokens (HMAC-SHA256 signed), circuit breakers, kill switches (4 modes), and append-only audit logging. It uses only Python stdlib -- zero third-party runtime dependencies. Install via `pip install hummbl-governance`.
-
-**Q: How do I install hummbl-governance?**
-A: Run `pip install hummbl-governance`. Requires Python 3.11 or newer. No additional dependencies are installed -- the package is stdlib-only. Source and docs at [github.com/hummbl-io/hummbl-governance](https://github.com/hummbl-io/hummbl-governance).
-
-**Q: What is Base120?**
-A: Base120 is a library of 120 validated mental models organized into 6 domains (Perspective, Inversion, Composition, Decomposition, Recursion, Systems). It includes an operator algebra for composing models and a contract validation CLI. AI agents use Base120 for structured reasoning via the HUMMBL MCP server.
-
-**Q: What is a v0.1-packet repo?**
-A: A v0.1-packet repo has a defined v0.1 boundary, prior art references, a schema, fixtures, and a receipt. It is the maturity level between seed and canonical. v0.1-packet repos are open for docs, schema, and fixture contributions, and for agent-safe work, but are not yet HUMMBL canon. Promotion to canonical requires an audit and an operator-authority decision.
-
-**Q: How is HUMMBL different from LangChain or CrewAI?**
-A: LangChain and CrewAI are agent orchestration frameworks. HUMMBL is a governance layer that sits alongside any orchestrator. It answers "what is this agent allowed to do?" not "how do I chain agents together." HUMMBL has zero runtime dependencies, uses deterministic controls (not probabilistic), and is tested with 2027 collected tests across the published libraries, covering unit tests for individual components, integration tests for multi-component orchestration, and property-based tests that verify determinism and canonical-form invariants.
+| Repository | Purpose | Visibility |
+| :--- | :--- | :--- |
+| **[hummbl-io/oss](https://github.com/hummbl-io/oss)** | Primary public monorepo: 47 in-tree Python packages, release pipeline, build locks, and documentation. | Public |
+| **[hummbl-io/nakedagent](https://github.com/hummbl-io/nakedagent)** | Autonomous coding agent with **zero third-party runtime dependencies**. Ollama-backed, stdlib-only Python. | Public |
+| **[hummbl-io/hummbl-canon](https://github.com/hummbl-io/hummbl-canon)** | Provenance-first corpus of quotable lines — claimed vs verified attribution, receipts, and personal resonance. | Public |
+| **[hummbl-io/hummbl-broadcast](https://github.com/hummbl-io/hummbl-broadcast)** | Continuous AI-generated video broadcast pipeline. | Public |
+| **[hummbl-io/.github](https://github.com/hummbl-io/.github)** | Organization defaults, incident response framework, PR & issue governance templates. | Org Defaults |
 
 ---
 
-[hummbl.io](https://hummbl.io) | [PyPI](https://pypi.org/project/hummbl-governance/) | [Linktree](https://linktr.ee/hummbl)
+## Quickstart
 
-Built by [@reubenbowlby](https://github.com/reubenbowlby) -- Founder & Principal Architect
+Install the canonical foundations directly from PyPI:
+
+```bash
+# Executable mental models for structured reasoning
+pip install base120
+
+# Deterministic safety primitives (stdlib-only, zero dependencies)
+pip install hummbl-governance
+
+# Multi-agent coordination bus and cognitive ledger
+pip install hummbl-bus hummbl-cognition
+```
+
+### Deterministic Safety in 4 Lines of Python
+
+HUMMBL primitives run entirely on the Python standard library. No bloated dependency trees, no network calls to external policy engines:
+
+```python
+from hummbl_governance.kill_switch import KillSwitch
+from hummbl_governance.circuit_breaker import CircuitBreaker
+
+# Instant, deterministic kill switch with local state check
+kill_switch = KillSwitch()
+assert not kill_switch.is_engaged(), "Fleet operations halted by operator"
+
+# Automatic circuit breaker: trips open after 3 failures, resets after cooldown
+breaker = CircuitBreaker(threshold=3, timeout=30.0)
+
+@breaker.protect
+def dispatch_agent_task(prompt: str) -> str:
+    # Your agent runtime logic here
+    return "completed"
+```
+
+---
+
+## Enterprise Posture & Security
+
+HUMMBL is engineered for single operators and enterprise teams running sovereign fleets of autonomous AI agents. We operate on **GitHub Enterprise** with uncompromising supply-chain and governance standards:
+
+1. **Zero External Runtime Dependencies**: Core governance primitives and Base120 have 0 third-party runtime dependencies. They cannot be compromised by upstream dependency hijacking or breaking sub-dependency releases.
+2. **Hash-Locked Build Environments**: Every published wheel is built in an isolated environment where all build tools, backends, and test extras are pinned by SHA-256 hashes in `requirements-build.lock` and installed via `pip --require-hashes`.
+3. **Cryptographic Provenance & Attestation**: Releases use PyPI Trusted Publishing (OIDC, zero long-lived credentials), are signed with Sigstore, include GitHub build-provenance attestations, and bundle CycloneDX Software Bills of Materials (SBOMs).
+4. **Deterministic Controls Over Probabilistic Guardrails**: Prompt filters and LLM self-evaluations are non-deterministic. HUMMBL enforces mathematical and operational guarantees: HMAC-SHA256 signed delegation tokens, hard resource budgets, 4-mode kill switches (process, network, agent, fleet), and verifiable state transition receipts.
+5. **Rigorous Test Coverage**: Over 3,500 automated tests enforce kernel invariants (K1–K14) and doctrine invariants (D1–D7) across Python 3.11 through 3.14.
+
+---
+
+## How HUMMBL Compares
+
+| Dimension | Orchestration Frameworks *(LangChain, CrewAI, AutoGen)* | HUMMBL |
+| :--- | :--- | :--- |
+| **Primary Question** | *"How do I chain prompts and route messages between agents?"* | *"What is an agent mathematically and contractually allowed to do?"* |
+| **Safety Mechanism** | Probabilistic prompt filters and model self-policing | Deterministic invariants, signed tokens, kill switches, and circuit breakers |
+| **Dependencies** | Dozens to hundreds of third-party packages | **Zero runtime dependencies** (Python standard library only) |
+| **Auditability** | Ephemeral console logs or vendor dashboard exports | Cryptographically verified, append-only coordination logs and state receipts |
+| **Lock-in** | Tightly coupled to specific runtime abstractions | Composable primitives that sit under **any** orchestrator or custom loop |
+
+---
+
+## Incident Response & Contributing
+
+- **Security Policy:** See [`SECURITY.md`](https://github.com/hummbl-io/.github/blob/main/SECURITY.md) for vulnerability disclosure procedures.
+- **Incident Response:** Read the organization-wide [Incident Response Playbook](https://github.com/hummbl-io/.github/blob/main/docs/incident-response.md) covering Sev0–Sev3 escalation, 48-hour postmortem requirements, and on-call practices.
+- **Contributing:** Review [CONTRIBUTING.md](https://github.com/hummbl-io/.github/blob/main/CONTRIBUTING.md) for commit standards, agent verification gates, and receipt requirements.
+
+---
+
+## Connect
+
+- **Website:** [hummbl.io](https://www.hummbl.io)
+- **Founder & Principal Architect:** Reuben Bowlby ([@hummbl-dev](https://github.com/hummbl-dev) · [@ReubenBowlby](https://x.com/ReubenBowlby))
+- **PyPI Organization:** [pypi.org/user/hummbl](https://pypi.org/user/hummbl/)
+- **Social / Links:** [linktr.ee/hummbl](https://linktr.ee/hummbl)
