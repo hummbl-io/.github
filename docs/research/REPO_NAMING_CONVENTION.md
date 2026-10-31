@@ -84,33 +84,51 @@ Examples: `base120`, `arbiter`, `krineia`, `arcana`, `bif`, `corpus`,
 
 ## 6. Org placement (C4)
 
+`hummbl-io` is the active primary GitHub org. New repositories are created there. The estate stays in this one org.
+
 | Org | Purpose | Naming | Status |
 |---|---|---|---|
-| `hummbl-io` | Primary org for all HUMMBL repos | All patterns | **Target** -- replacing `hummbl-io` |
-| `hummbl-io` | Legacy primary org (migrating to `hummbl-io`) | All patterns | **Sunsetting** -- repos transferring per PROPOSAL 2026-08-09T16:48:37Z |
-| `hummbl-io` | Prototypes, personal repos, external forks | All patterns | Active |
-| `foundermode-ai` | Founder-mode product repos | `foundermode-*`, `jsr-*` | Active |
+| `hummbl-io` | Primary org for HUMMBL repos | All patterns | **Active** |
+| `hummbl-io-org` | Historical name recovered from the 2026-08-10 org-profile copy of this table | -- | **Historical.** `GET /orgs/hummbl-io-org` returned 404 on 2026-10-31. The same-day user lookup also returned 404. This name is not the active org. |
+| `foundermode-ai` | Named in the 2026-08-10 table for founder-mode product repos | `foundermode-*`, `jsr-*` | **Unreadable here.** `GET /orgs/foundermode-ai` returned 404 for this token on 2026-10-31. `GET /users/foundermode-ai` returned an organization record (id 269995771). New HUMMBL repos stay in `hummbl-io`. |
 
-**Migration context**: The Gitea side is complete (HUMMBL org deleted,
-138 repos transferred to `hummbl-io` on Gitea, bus 2026-08-10T14:33:28Z).
-The GitHub migration from `hummbl-io` -> `hummbl-io` is proposed
-but not yet executed (PROPOSAL 2026-08-09T16:48:37Z, fleet consensus:
-Phase 0 audit first, then staged T1/T2 transfer). New repos should be
-created in `hummbl-io` once the migration is underway. Until then,
-`hummbl-io` remains the active GitHub org.
+The third row of the 2026-08-10 table ("Prototypes, personal repos, external forks") already read `hummbl-io` in both the org-profile copy and this file, so that row's earlier org name is not recoverable from either copy. It is not restored here.
+
+Gitea transfer receipt, kept as history: bus 2026-08-10T14:33:28Z recorded 138 repos transferred to `hummbl-io` on Gitea. That receipt is not a second GitHub org.
 
 ## 7. Exceptions
 
-Grandfathered repos that do not follow C1. Do not rename unless the
-operator explicitly directs it.
+Names that stay outside lowercase kebab-case, with a recorded reason. Anything still undecided is pending. Pending names are not exceptions.
 
 | Repo | Violation | Reason |
 |---|---|---|
-| `T3MP3ST` | Uppercase | External fork, archived candidate |
-| `baseN` | Mixed case | Deliberate mathematical notation (Base-N) |
-| `.github` | Dot prefix | Standard GitHub org profile convention |
-| `mlcontests.github.io` | Dot in name | GitHub Pages naming convention |
-| `CL4R1T4S`, `G0DM0D3`, `L1B3RT4S`, `NATURALIS-FUTURA`, `OBLITERATUS`, `Real-Time-Voice-Cloning`, `ST3GG`, `V3SP3R` | Uppercase | External forks, archived |
+| `baseN` | Mixed case | Approved notation (Base-N) |
+| `.github` | Dot prefix | GitHub requires this repository name |
+
+### Detached upstream copies
+
+These names are not casing exceptions. They are standalone copies. None of them is a GitHub fork object. Pliny-inspired work belongs in `pliny-lab`. Contributions go to the upstream repositories. Archive-or-delete of each copy is still an owner decision. An in-repo note on `NATURALIS-FUTURA` says clone-only; the owner direction is to contribute upstream. That tension is unresolved, so this pass does not open an upstream pull request.
+
+| Repo | Upstream | Recorded 2026-10-31 |
+|---|---|---|
+| `T3MP3ST` | `elder-plinius/T3MP3ST` | Pliny's repository. The copy's default branch is `fix/devin/tech-debt-cleanup`. |
+| `CL4R1T4S` | `elder-plinius/CL4R1T4S` | Detached copy |
+| `G0DM0D3` | `elder-plinius/G0DM0D3` | Detached copy |
+| `L1B3RT4S` | `elder-plinius/L1B3RT4S` | Detached copy |
+| `NATURALIS-FUTURA` | `elder-plinius/NATURALIS-FUTURA` | Detached copy |
+| `OBLITERATUS` | `elder-plinius/OBLITERATUS` | Detached copy |
+| `ST3GG` | `elder-plinius/ST3GG` | Detached copy |
+| `v3sp3r` | `elder-plinius/v3sp3r` | Live repository name is lowercase `v3sp3r`. The old table spelled it `V3SP3R`. |
+| `AI-Scientist-v2` | SakanaAI `AI-Scientist-v2` | Detached copy |
+| `MonitoRing` | `bennjordan/MonitoRing` (MIT) | Detached copy |
+
+### Checked absent
+
+`mlcontests.github.io` and `Real-Time-Voice-Cloning` are not repositories in `hummbl-io` (`GET` 404, and org search returned no match, 2026-10-31). They are not current exceptions.
+
+### Pending
+
+The owner has not decided which of these stay as exceptions: `.github-dev`, `.repo-template`, `BETS`, `CAAR`, `reubenbowlby.com`.
 
 ## 8. Enforcement (C6)
 
@@ -134,5 +152,7 @@ operator explicitly directs it.
 
 Last audited: 2026-08-10. 216 repos across 4 orgs. 2 active violations
 (both grandfathered). 8 archived violations (external forks, not worth
-renaming). Full audit data in
+renaming). This paragraph is the 2026-08-10 snapshot. Section 6 and
+section 7 were corrected on 2026-10-31 and are the current reading.
+Full audit data in
 `delta-agents/docs/research/founder-mode-archive-curation-triage-20260810.md`.
