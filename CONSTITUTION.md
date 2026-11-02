@@ -1,7 +1,7 @@
 # CONSTITUTION.md — .github
 
 **Status:** v0.1
-**Steward:** HUMMBL, LLC
+**Steward:** HUMMBL
 **Approving human:** Reuben Bowlby
 **Standard:** HUMMBL Repo Standard v0.1
 **Source of record:** git
@@ -35,7 +35,7 @@ This constitution operates under the HUMMBL Repo Standard (`hummbl-io/hummbl-gov
 
 ## 5. Authority
 
-- **Steward:** HUMMBL, LLC
+- **Steward:** HUMMBL
 - **Approving human:** Reuben Bowlby
 
 ## 6. Receipt-triggering changes

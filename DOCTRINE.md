@@ -1,7 +1,7 @@
 # DOCTRINE.md - .github
 
 **Status:** v0.1
-**Steward:** HUMMBL, LLC
+**Steward:** HUMMBL
 
 ## 1. Thesis
 This repo holds organization-wide defaults and the public profile for the HUMMBL GitHub organization. The bet is that centralized, version-controlled defaults � issue templates, PR templates, security policy, contributing guide, and fleet labels � produce more consistent governance across repos than per-repo configuration.
