@@ -85,7 +85,7 @@ These repos don't need CI (internal docs, research, templates, personal).
 |------|-------------|--------|
 | `agents` | Fleet agent governance: skills, rules, audit reports, and skill-regist |  |
 | `hummbl-brand` |  |  |
-| `hummbl-dev` | HUMMBL, LLC — Governed AI agent infrastructure. Base120 cognitive fram | ai-agents, ai-governance, ai-safety, base120, governance-primitives |
+| `hummbl-dev` | HUMMBL — Governed AI agent infrastructure. Base120 cognitive fram | ai-agents, ai-governance, ai-safety, base120, governance-primitives |
 | `hummbl-kernel-forge` |  |  |
 | `shared-design-systems` | Shared design systems workspace — canonical tokens, component samples, |  |
 
@@ -274,7 +274,7 @@ These repos don't need CI (internal docs, research, templates, personal).
 | `hd-ai-education-internal` |  |  |
 | `hd-ai-education-research` |  |  |
 | `hummbl-cca-f` | HUMMBL CCA-F - cognitive complexity assessment framework |  |
-| `hummbl-corporate` | HUMMBL LLC canonical corporate entity registry, legal filings, banking |  |
+| `hummbl-corporate` | HUMMBL canonical corporate entity registry, legal filings, banking |  |
 | `hummbl-design-docs` | Cross-repo fleet-level design docs — virality models, public-version p |  |
 | `hummbl-fractional-bench` |  |  |
 | `hummbl-homebrew` |  |  |
