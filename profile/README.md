@@ -8,6 +8,6 @@ HUMMBL is open-source infrastructure for governed agent fleets: a coordination b
 
 **Also ours:** [`nakedagent`](https://github.com/hummbl-io/nakedagent) — the zero-dependency agent you can read end-to-end · the [Base120 Lean registry work](https://github.com/hummbl-io/oss/tree/main/packages/lean) — 120 mental models, formally checked.
 
-**Research:** 10 published paper concepts on Zenodo, receipts-grade and openly licensed — the corpus is part of the product.
+**Research:** Agent-governance research, receipts-grade and openly licensed — new corpus in preparation.
 
 **Building on the bus?** The oss Discussions are where users show what they're running — and, if you choose, share what's working. Nothing is collected from you for downloading; what you post there is what's shared, and posting is the consent.
