@@ -9,5 +9,5 @@ regenerate rather than hand-edit.
 | `adr/` | architecture decision records | 2 |
 | `audits/` | audits, inventories and scans | 2 |
 | `handoffs/` | session handoffs and branch closures | 1 |
-| `operations/` | runbooks, playbooks, plans, status and operator notes | 1 |
+| `operations/` | runbooks, playbooks, plans, status and operator notes | 3 |
 | `research/` | research notes and digests | 8 |

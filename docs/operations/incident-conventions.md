@@ -47,7 +47,7 @@ Examples:
 
 ### Postmortem Process
 
-1. **Create the postmortem file** in the relevant repo's `docs/postmortems/` directory using the [postmortem template](../POSTMORTEM_TEMPLATE.md).
+1. **Create the postmortem file** in the relevant repo's `docs/postmortems/` directory using the [postmortem template](../../.github/POSTMORTEM_TEMPLATE.md).
 2. **Apply the `postmortem` label** to the incident tracking issue.
 3. **Reference the postmortem file** in the tracking issue — add a comment or update the issue body with a link to the postmortem file path.
 4. **Schedule a blameless review** meeting within 1 week of resolution.
@@ -59,7 +59,7 @@ All incidents should be tracked using a GitHub issue with:
 
 - **Title format:** `[INCIDENT] <brief description>`
 - **Labels:** `incident` + appropriate `sev:*` label
-- **Issue body:** Use the [incident issue template](../ISSUE_TEMPLATE/incident.md) sections (Summary, Impact, Timeline, Root Cause, Action Items, Lessons Learned)
+- **Issue body:** Use the [incident issue template](../../.github/ISSUE_TEMPLATE/incident.md) sections (Summary, Impact, Timeline, Root Cause, Action Items, Lessons Learned)
 
 ### Linking Postmortems to Issues
 

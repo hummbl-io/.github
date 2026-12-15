@@ -15,4 +15,4 @@ Report security vulnerabilities by email as described in `SECURITY.md`.
 For public coordination, choose the issue form whose required fields change
 routing, review, CI, or audit handling. Use `source-candidate` for provenance,
 prior-art, citation, or source-intake requests. If no form fits, use the linked
-`hummbl-io/hummbl-io` command surface from the README.
+`hummbl-io/.github` command surface from the README.

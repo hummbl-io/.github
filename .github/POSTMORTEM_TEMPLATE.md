@@ -91,4 +91,4 @@
 
 ---
 
-> **Note:** This postmortem follows the hummbl-io [Incident Response Playbook](../docs/incident-response.md). Postmortems are required for all Sev0–Sev2 incidents and must be completed within 48 hours of incident resolution.
+> **Note:** This postmortem follows the hummbl-io [Incident Response Playbook](../docs/operations/incident-response.md). Postmortems are required for all Sev0–Sev2 incidents and must be completed within 48 hours of incident resolution.
