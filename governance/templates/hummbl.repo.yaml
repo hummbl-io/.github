@@ -2,8 +2,8 @@
 #
 # Starter template from hummbl-io/.github/governance/templates/.
 # Do not copy verbatim. Replace every <repo>, <...> placeholder.
-# Schema: hummbl-io/hummbl-governance/schemas/hummbl-repo-manifest.schema.json
-# Standard: hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md
+# Schema: hummbl-io/hummbl-governance/schemas/hummbl-repo-manifest.schema.json (internal repo — fleet members only)
+# Standard: hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md (internal repo — fleet members only)
 
 schema: "hummbl-repo-manifest@0.1"
 
