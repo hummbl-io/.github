@@ -51,7 +51,7 @@ Examples: `apex-nexus`, `anvil-fleet`, `founder-mode`, `delta-agents`,
 
 Pattern/reference repos that express a domain as versioned, auditable
 code. Must be v0.1-packet maturity or higher (see
-[REPO_MATURITY_MODEL.md](REPO_MATURITY_MODEL.md)).
+[CONTRIBUTING.md](../../CONTRIBUTING.md#repo-maturity)).
 
 Examples: `governance-as-code`, `policy-as-code`, `security-as-code`,
 `agent-as-code`, `observability-as-code`.
@@ -143,8 +143,8 @@ The owner has not decided which of these stay as exceptions: `.github-dev`, `.re
 
 | Document | Covers | Relationship |
 |---|---|---|
-| [REPO_MATURITY_MODEL.md](REPO_MATURITY_MODEL.md) | Maturity levels (seed, v0.1-packet, active, canonical) | Orthogonal -- naming is independent of maturity |
-| [repo-map.md](https://github.com/hummbl-io/hummbl-io/blob/main/docs/repo-map.md) | Repo classification by maturity + surface type | Should reference this convention |
+| [CONTRIBUTING.md](../../CONTRIBUTING.md#repo-maturity) | Maturity levels (seed, v0.1-packet, active, canonical) | Orthogonal -- naming is independent of maturity |
+| repo-map.md (planned, not yet published) | Repo classification by maturity + surface type | Should reference this convention |
 | [CONTRIBUTING.md](../../CONTRIBUTING.md) | Commit format, PR process, contributor guidelines | References this convention (section: Repo maturity) |
 | `hummbl-repo-factory` | Repo-birth process (admission, authority, receipt) | Validator should check naming |
 
