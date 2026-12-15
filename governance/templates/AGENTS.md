@@ -2,7 +2,7 @@
 
 > **This is a starter template from `hummbl-io/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
 >
-> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
+> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md` (internal repo — fleet members only)
 >
 > Root governance must be model/provider/vendor neutral. No provider name (Claude, Codex, Devin, Gemini, Cursor, OpenAI, Anthropic, Cognition, Copilot, etc.) may appear as a precondition of authority in this file. Provider-specific guidance lives in adapter docs under `docs/` or `.hummbl/`.
 
