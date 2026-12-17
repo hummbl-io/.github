@@ -1,6 +1,6 @@
 # Lexicon Allowlist Policy
 
-**Version:** v0.1
+**Version:** v0.1\\
 **Scope:** What belongs in `acronym_allowlist.txt` vs the registry
 
 ---
