@@ -107,7 +107,7 @@ This document defines the hummbl-io incident response framework: severity levels
 ### Postmortem Process
 1. IC or designated author creates a postmortem markdown file in `docs/postmortems/` of the relevant repo.
 2. File name format: `YYYY-MM-DD-<short-incident-name>.md`.
-3. Use the [postmortem template](../POSTMORTEM_TEMPLATE.md).
+3. Use the [postmortem template](../../.github/POSTMORTEM_TEMPLATE.md).
 4. Apply the `postmortem` label to the tracking issue and reference the postmortem file path.
 5. Schedule a blameless postmortem review meeting within 1 week.
 6. Action items from the postmortem are tracked as issues with owners and due dates.
@@ -134,8 +134,8 @@ The following labels should be available on all key repos:
 
 ## Issue Template
 
-Use the [incident issue template](../ISSUE_TEMPLATE/incident.md) for all incident tracking issues. The template includes sections for Summary, Impact, Timeline, Root Cause, Action Items, and Lessons Learned.
+Use the [incident issue template](../../.github/ISSUE_TEMPLATE/incident.md) for all incident tracking issues. The template includes sections for Summary, Impact, Timeline, Root Cause, Action Items, and Lessons Learned.
 
 ---
 
-> This playbook is a living document. Propose changes via PR to `.github/docs/incident-response.md`.
+> This playbook is a living document. Propose changes via PR to `docs/operations/incident-response.md`.

@@ -2,8 +2,8 @@
 
 Starter templates for the HUMMBL Repo Standard v0.1.
 
-- **Canonical standard:** `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
-- **Manifest schema:** `hummbl-io/hummbl-governance/schemas/hummbl-repo-manifest.schema.json`
+- **Canonical standard:** `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md` (internal repo — fleet members only)
+- **Manifest schema:** `hummbl-io/hummbl-governance/schemas/hummbl-repo-manifest.schema.json` (internal repo — fleet members only)
 
 ## What's here
 

@@ -27,7 +27,7 @@ Thank you for your interest in contributing to HUMMBL projects. This is the org-
 | Evidence/research | claim-evidence-ledger, research-source-packets, ai-source-verification |
 | Tool builder | hummbl-governance, base120, arbiter, mcp-server |
 
-New to the org? Start at [hummbl-io/hummbl-io START_HERE.md](https://github.com/hummbl-io/hummbl-io/blob/main/START_HERE.md).
+New to the org? Start at the [hummbl-io/.github org-defaults README](https://github.com/hummbl-io/.github).
 
 ## Repo maturity
 

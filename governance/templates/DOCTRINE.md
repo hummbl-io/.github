@@ -2,7 +2,7 @@
 
 > **This is a starter template from `hummbl-io/.github/governance/templates/`. Do not copy verbatim. Replace every `<repo>`, `<...>` placeholder, and `REPO-SPECIFIC:` marker with locally specific content. Delete this banner.**
 >
-> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md`
+> Canonical standard: `hummbl-io/hummbl-governance/docs/standards/HUMMBL_REPO_STANDARD.md` (internal repo — fleet members only)
 
 **Status:** draft v0.1
 **Steward:** <steward>
@@ -31,7 +31,7 @@
 
 ## 5. Related doctrines
 
-<REPO-SPECIFIC: cite related doctrines in other repos by path, e.g. `hummbl-io/krineia/DOCTRINE.md`. Do not duplicate them here.>
+<REPO-SPECIFIC: cite related doctrines in other repos by path, e.g. `hummbl-io/krineia/DOCTRINE.md`. (internal repo — fleet members only) Do not duplicate them here.>
 
 ## 6. Open questions
 
