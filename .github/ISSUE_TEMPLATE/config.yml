@@ -3,6 +3,6 @@ contact_links:
   - name: Security vulnerability report
     url: mailto:reuben@hummbl.io
     about: Report security issues privately by email. Do not open a public issue.
-  - name: HUMMBL profile and project index
+  - name: HUMMBL organization README and repository index
     url: https://github.com/hummbl-io/.github
-    about: Review the canonical project map before opening account-level issues.
+    about: Review organization-wide defaults, contributor guidance, and repository links before opening an issue.
