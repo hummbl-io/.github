@@ -27,6 +27,8 @@ These files apply to all repos in the org that do not carry local overrides.
 
 ## CI Posture
 
+The [shared PR check](docs/research/GOVERNED_PR_CHECK.md) runs when invoked by another workflow.
+
 This repository provides organization-wide GitHub defaults and profile content. Validate changes by:
 
 - Preview Markdown changes in GitHub rendering.

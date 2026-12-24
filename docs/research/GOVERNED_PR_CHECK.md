@@ -20,7 +20,13 @@ pilot repositories show acceptable false-positive rates.
 
 ## Reusable Workflow
 
-Pilot repositories can call the default workflow:
+Call the workflow from a pull request event. Replace `REVIEWED_COMMIT_SHA`
+with the full SHA of a reviewed revision of this repository. The job uses
+GitHub-hosted Ubuntu for public callers and keeps the existing Linux runner
+pool for private callers. It reads [all changed filenames](https://docs.github.com/en/rest/pulls/pulls#list-pull-requests-files)
+in pages of 100. Missing counts, inconsistent results or more than 3,000
+files stop the job before a partial report can be produced. This is an
+input error even when policy findings are advisory.
 
 ```yaml
 name: Governed PR Check
@@ -35,7 +41,7 @@ permissions:
 
 jobs:
   governed-pr-check:
-    uses: hummbl-io/.github/.github/workflows/governed-pr-check.yml@main
+    uses: hummbl-io/.github/.github/workflows/governed-pr-check.yml@REVIEWED_COMMIT_SHA
     with:
       fail-on-findings: false
 ```
